@@ -1,0 +1,13 @@
+Ikarosz microsite – GitHub Pages-csomag (2026. december 3., 18:30)
+
+Fájlok (mind a négy jelszóval védett, jelszó: Ikarosz2026):
+  index.html      – a microsite (feladatok, tippek, szöveges források, hazavihető csomag)
+  wura.html       – Wura (szimulált Jira)
+  wuro.html       – Wuro board
+  wuro-kep.html   – Wuro board képként
+
+Ezt kell még mellé tenned, ugyanabba a mappába:
+  ikarosz-diasor.pdf – a diasor PDF-exportja (a hazavihető csomag gombja erre mutat)
+
+Feltöltés: a régi fájlokat cseréld le ezekre (ugyanazok a nevek). Utána nyisd meg privát ablakban
+és telefonon: egyszer kéri a jelszót, aztán a Wura/Wuro már nem.
